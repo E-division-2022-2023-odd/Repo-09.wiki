@@ -56,7 +56,7 @@ The Children's Automata toy must be ready within 4 months and its cost must be c
 |4.|The automate toy should notify to indicate completion|
 
 ## Problem definition1.3
-The children's automata toy should be equipped with a sound system 
+The children's automata toy should be equipped with a sound system to help aid the learning of children under the age of 12. The toy can also use functioning lights for the child's pleasure and enjoyment. The automata toy should notify to indicate comnpletion.
 
 
 ## Problem definition
