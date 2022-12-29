@@ -7,6 +7,7 @@
 |4|Sensing Units|
 |5|Body Ear Movement|
 |6|Indication(completion)|
+|7|Total Movement|
 
 # 3.2 Morphological Chart
 |Sr.no|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
