@@ -1,1 +1,21 @@
-# Function Char
+# 3.1 Establishing Function
+|sr no|Functions|
+|-----|---------|
+|1|Body Legs Movement|
+|2|Indication|
+|3|User input|
+|4|Sensing Units|
+|5|Body Ear Movement|
+|6|Indication(completion)|
+
+# 3.2 Morphological Chart
+|Sr.no|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
+|-----|-------------|-------|-------|-------|-------|
+|1|Legs movement|![](https://media3.giphy.com/media/cugOguK3T7rpK/giphy.gif)Gears|![](https://technologystudent.com/gears1/pully11a.gif)Pulley|![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/f2666f37283ef30d8ca46f9c46267430/large.gif)Conveyer Belt|![](https://media3.giphy.com/media/3o6ozhkB5G7uEpE5na/giphy.gif)Wheels|
+|2|Indication(completion)|![](https://www.red-dot.org/index.php?f=59406&token=b56d851be23cfcaff7be15b5784435506f40e480&eID=tx_solr_image&size=large&usage=hero)LED screen|![](https://navbharattimes.indiatimes.com/photo/msid-87116395,imgsize-19486/pic.jpg)LED lights|![](https://bestanimations.com/media/speakers/331996823speakers-subwoofer-playing-music-animated-gif-image-9.gif)Speaker|
+|3|Accept the coin|![](https://www.shutterstock.com/image-photo/gold-coin-slot-old-jukebox-260nw-749735833.jpg)Slot|![](https://m.media-amazon.com/images/I/61JUCvkoPtL._SY355_.jpg)Shutter stock|![](https://www.mepits.com/uploads/FeaturedProducts/Gallery/2493/zoom_mepits_pdt_2493_1684645624.jpg)Coin sensor|
+|4|Sensing Units|![](https://i.gifer.com/origin/5a/5acdf108c17f84dcb1e02df7e2c51f53.gif)Arduino|![](https://solderingmind.com/wp-content/uploads/2019/06/Motion-sensor-connection.png)PIR Sensor|![](https://hackster.imgix.net/uploads/attachments/553244/ultrasonic1_lU8Rree1KR.gif?auto=compress&gifq=35&w=680&h=510&fit=max)Ultrasonic sensor|![](https://thumbs.gfycat.com/GraveSoupyAnophelesmosquito-size_restricted.gif)Position Sensor|
+|5|Ear Movement|![](https://media3.giphy.com/media/cugOguK3T7rpK/giphy.gif)Gears|![](https://islproducts.com/wp-content/uploads/NEMA-34-hybrid-stepper-motor-86mm-1.jpg)Stepper Motor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE5PJpPKNc8fC9k9Z1JHC0ZW0SFj37Wag97g&usqp=CAU)Servo motor|  
+|6|Total movement|![](https://939506.smushcdn.com/2600047/wp-content/uploads/2016/01/DC-Motor-Diagram.gif?lossy=1&strip=1&webp=1)DC Motor|![](https://media3.giphy.com/media/cugOguK3T7rpK/giphy.gif)Gears|![](https://upload.wikimedia.org/wikipedia/commons/4/41/Nockenwelle_ani.gif?20140520092235)Cam|![](https://j.gifs.com/mGlbao.gif)BLDC motor|
+
+
