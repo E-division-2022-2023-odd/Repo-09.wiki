@@ -31,14 +31,10 @@
 |3.|  It is a simple, child-friendly and safe to use Automata toy|
 |4.|   It is both  battery operated and connects to electricity|
 
-## List of functions
-|Srl no.|Functions|
-|-------|---------|
-|1.|The children's automata toy should be moveable|
-|2.| The children's toy should be well illuminated for its aesthetic value and hence must use functioning lights|
-|3.|It must employ an in-built sound system for the child's pleasure|
-|4.|The automate toy should notify to indicate completion|
+## Problem Definition1.1
+The children's automata toy is a semi-automatic device that must make an excellent  play-toy ie. user friendly and portable. It should be carved out of wood or cardboard. It is both battery operated and can use electricity. 
 
+ 
 ## List of Constraints
 |Srl no.|Constraints|
 |-------|-----------|
@@ -46,6 +42,21 @@
 |2.|The budget of the toy is restricted to INR1000|
 |3.|The maximum weight of this automata toy must be within 500gm|
 |4.|The automata children's toy must work 3-4 hours|
+
+# Problem definition1.2
+The Children's Automata toy must be ready within 4 months and its cost must be covered within a budget of INR1000. The dimensions of the toy must be 2*2*2 ft and should be below 500g. Further, it must work for a minimum of 3-4 hours. 
+
+
+## List of functions
+|Srl no.|Functions|
+|-------|---------|
+|1.|The children's automata toy should be moveable|
+|2.| The children's toy should be well illuminated for its aesthetic value and hence must use functioning lights|
+|3.|It must employ an in-built sound system for the child's pleasure and learning|
+|4.|The automate toy should notify to indicate completion|
+
+## Problem definition1.3
+The children's automata toy should be equipped with a sound system 
 
 
 ## Problem definition
