@@ -47,3 +47,16 @@
 ||battery operated|12|It is eqqupied with 2 batteries|
 ||Cost|-8|As gears and wood and acryclic are used so cost increases but not too much|
 
+# 4.4 Selected Designs
+![20230112_154615](https://user-images.githubusercontent.com/120375433/212045764-a0a586eb-3139-4988-86f1-858b439d25b0.jpg)
+
+# 4.5 SubSystems
+|Sr.No|SubSystems|
+|-----|----------|
+|1|User Input|
+|2|Accepting the Coin|
+|3|Indication|
+
+# 4.6 Interaction Details
+
+
