@@ -7,9 +7,7 @@
 |4|Total Movement|
 
 # 3.2 Function Tree
-
-
-
+![Function Tree](https://user-images.githubusercontent.com/120375433/212027933-9736cedf-99c6-489d-8e1f-90b46d42a7f3.jpg)
 
 # 3.3 Morphological Chart
 |Sr.no|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
