@@ -58,5 +58,20 @@
 |3|Indication|
 
 # 4.6 Interaction Details
+ |Leg Movement| Movement|User input|
+ |------------|---------|-----------|
+ |Spatial|yes|-|
+|Data|yes|yes|
+|Material|-|-|
 
+|Accept the coin |direction |User input|
+|----------------|----------|----------|
+|Spatial|-|-|
+|Data |-|yes|
+|Material|yes|yes|
 
+|Completion Motion |User input|Direction |
+|------------------|----------|----------|
+|Spatial|-|yes|
+|Data|yes |-|
+|Material |-|-|
