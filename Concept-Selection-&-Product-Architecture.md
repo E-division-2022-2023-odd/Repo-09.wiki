@@ -51,7 +51,7 @@
 ![image](https://user-images.githubusercontent.com/120322650/212333268-97d9e46a-0ccb-4485-897a-e5940145cae2.png)
 
 # 4.5 Functional Clustering 
-
+![image](https://user-images.githubusercontent.com/120322650/212371800-c50206e5-1409-48a9-a8d0-70e908a8f2c1.png)
 
 # 4.6 SubSystems
 |Sr.No|SubSystems|
