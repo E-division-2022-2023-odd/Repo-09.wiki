@@ -50,14 +50,17 @@
 # 4.4 Selected Designs
 ![image](https://user-images.githubusercontent.com/120322650/212333268-97d9e46a-0ccb-4485-897a-e5940145cae2.png)
 
-# 4.5 SubSystems
+# 4.5 Functional Clustering 
+
+
+# 4.6 SubSystems
 |Sr.No|SubSystems|
 |-----|----------|
 |1|User Input|
 |2|Accepting the Coin|
 |3|Indication|
 
-# 4.6 Interaction Details
+# 4.7 Interaction Details
  |Leg Movement| Movement|User input|
  |------------|---------|-----------|
  |Spatial|yes|-|
