@@ -48,7 +48,7 @@
 ||Cost|-8|As gears and wood and acryclic are used so cost increases but not too much|
 
 # 4.4 Selected Designs
-!
+![image](https://user-images.githubusercontent.com/120322650/212333268-97d9e46a-0ccb-4485-897a-e5940145cae2.png)
 
 # 4.5 SubSystems
 |Sr.No|SubSystems|
