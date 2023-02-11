@@ -13,7 +13,7 @@
 |11|jumper wires|female to male|30|
 |12|jumper wires|female to male|30|
 |13|Arduino MEGA 2560|-|01|
-|14|DC motars|-|2|
+|14|DC motors|-|2|
 |15|bread board|-|02|
 |16|
 
