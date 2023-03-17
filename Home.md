@@ -1,6 +1,6 @@
 ### GROUP 9 
 
- # ELEPHANT A0TUMATA TOY 
+ # ELEPHANT AUTOMATA TOY 
 
 Roll number | Name | USN
 -- | -- | --
